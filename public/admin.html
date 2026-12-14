@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sicily House Admin</title><link rel="stylesheet" href="admin.css"></head>
+<body>
+<div id="auth" class="auth" hidden><form id="authForm" class="card"><h1>Sicily House <em>Admin</em></h1><p id="authHelp"></p><label>Password<input type="password" id="password" required minlength="8" autocomplete="current-password"></label><button class="btn">Continue</button><p id="authError" class="error"></p></form></div>
+<div id="shell" class="shell" hidden>
+<aside><div class="logo">Sicily <em>House</em></div><nav id="tabs"><a href="#dashboard">Dashboard</a><a href="#rooms">Rooms &amp; photos</a><a href="#offers">Offers</a><a href="#content">Website content</a><a href="#bookings">Bookings</a><a href="#requests">Guest requests</a></nav><a href="/" target="_blank" class="side">View website ↗</a><button id="logout" class="side">Sign out</button></aside>
+<main id="view"></main></div>
+<dialog id="editor"></dialog><div class="toast" id="toast" role="status"></div>
+<script src="common.js"></script><script src="admin.js"></script></body></html>

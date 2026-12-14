@@ -1,0 +1,127 @@
+{
+  "settings": {
+    "hotelName": "Sicily House",
+    "heroEyebrow": "A SLOWER WAY TO DISCOVER SICILY",
+    "heroTitle": "Find your",
+    "heroAccent": "own Sicily.",
+    "heroText": "A thoughtful stay, shaped by the island, its flavours and its light.",
+    "heroImage": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=2000&q=80",
+    "introText": "A calm hideaway inspired by the textures, traditions and timeless beauty of Sicily.",
+    "poolImage": "https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=1800&q=80",
+    "diningImage": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1300&q=80",
+    "coastImage": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1800&q=80",
+    "email": "hello@sicilyhouse.example",
+    "phone": "+39 000 000 0000",
+    "address": "Sicily, Italy · Exact street address is a placeholder."
+  },
+  "rooms": [
+    {
+      "id": "classic",
+      "name": "Classic Room",
+      "guests": 2,
+      "size": "22 m²",
+      "stepFree": "No",
+      "price": 145,
+      "units": 10,
+      "tag": "A quiet retreat",
+      "desc": "Soft natural textures, considered details and everything you need to slow down.",
+      "visible": true,
+      "photos": [
+        {
+          "url": "https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1400&q=80",
+          "caption": "Classic Room, sample photo"
+        }
+      ]
+    },
+    {
+      "id": "deluxe",
+      "name": "Deluxe Terrace",
+      "guests": 2,
+      "size": "30 m²",
+      "stepFree": "Yes · demo",
+      "price": 195,
+      "units": 10,
+      "tag": "Private terrace",
+      "desc": "A little more space, with a private terrace for slow Sicilian mornings.",
+      "visible": true,
+      "photos": [
+        {
+          "url": "https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1400&q=80",
+          "caption": "Deluxe Terrace, sample photo"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1400&q=80",
+          "caption": "Seating area, sample photo"
+        }
+      ]
+    },
+    {
+      "id": "suite",
+      "name": "Junior Suite",
+      "guests": 3,
+      "size": "42 m²",
+      "stepFree": "Yes · demo",
+      "price": 265,
+      "units": 10,
+      "tag": "Room to linger",
+      "desc": "A generous suite with a separate sitting area and warm island-inspired finishes.",
+      "visible": true,
+      "photos": [
+        {
+          "url": "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1400&q=80",
+          "caption": "Junior Suite, sample photo"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1400&q=80",
+          "caption": "Bedroom, sample photo"
+        }
+      ]
+    }
+  ],
+  "offers": [
+    {
+      "id": "anniversary",
+      "name": "A Sicilian anniversary",
+      "tag": "CELEBRATE TOGETHER",
+      "price": "From €390",
+      "desc": "Two nights, a welcome treat and a candlelit dinner. Sample package only.",
+      "img": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=80",
+      "visible": true
+    },
+    {
+      "id": "spa",
+      "name": "Slow spa weekend",
+      "tag": "REST & RESET",
+      "price": "From €320",
+      "desc": "A restorative stay with a sample wellness experience for two.",
+      "img": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=80",
+      "visible": true
+    },
+    {
+      "id": "island",
+      "name": "Island discoveries",
+      "tag": "LOCAL MOMENTS",
+      "price": "From €275",
+      "desc": "Explore seasonal food, culture and local experiences with a curated guide.",
+      "img": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=900&q=80",
+      "visible": true
+    }
+  ],
+  "bookings": [
+    {
+      "ref": "SH-2027-1042",
+      "name": "Alex Morgan",
+      "email": "guest@example.com",
+      "roomId": "deluxe",
+      "room": "Deluxe Terrace",
+      "checkin": "2027-06-12",
+      "checkout": "2027-06-15",
+      "guests": 2,
+      "extras": "Spa treatment for two",
+      "total": 735,
+      "status": "Confirmed (demo)",
+      "created": "2026-12-13T12:00:00"
+    }
+  ],
+  "requests": []
+}

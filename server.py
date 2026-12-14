@@ -277,7 +277,7 @@ class Handler(SimpleHTTPRequestHandler):
             raise Bad("Invalid data.")
         return data
 
-    def handle_request(self, method):
+    def process_request(self, method):
         # Only answer to local host names (blocks DNS rebinding).
         if not CLOUD and self.headers.get("Host", "").split(":")[0] not in ("localhost", "127.0.0.1"):
             return self.send_error(403)
@@ -304,16 +304,16 @@ class Handler(SimpleHTTPRequestHandler):
             self.reply({"error": "Something went wrong on the server."}, 500)
 
     def do_GET(self):
-        self.handle_request("GET")
+        self.process_request("GET")
 
     def do_POST(self):
-        self.handle_request("POST")
+        self.process_request("POST")
 
     def do_PUT(self):
-        self.handle_request("PUT")
+        self.process_request("PUT")
 
     def do_DELETE(self):
-        self.handle_request("DELETE")
+        self.process_request("DELETE")
 
     def send_upload(self, name):
         raw = get_image(name) if re.fullmatch(r"[\w-]+\.(jpg|png|webp)", name) else None
